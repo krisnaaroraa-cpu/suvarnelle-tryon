@@ -37,8 +37,8 @@ finishing the look.
    visual check before they are committed.
 4. **The key never leaves the server.** `CLOTHSY_API_KEY` is a Vercel environment variable read only by
    the route handler. It is not in this repository, not in the built output, and never in client
-   JavaScript. `npm run build && grep -r clothsy_live .next` is the check before any deploy is called
-   done.
+   JavaScript. Before any deploy is called done, the built output and the repository are grepped for the key
+   prefix and for the key itself; both must come back empty.
 
 ## Environment
 
