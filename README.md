@@ -1,7 +1,7 @@
 # Suvarnelle · The Trousseau Room
 
 A virtual try-on room for a Jaipur jewellery house that has added a small made-to-order clothing
-capsule. A shopper uploads one photograph, sees any of four looks on herself, and each look page shows
+capsule. A shopper uploads one photograph, sees any of three looks on herself, and each look page shows
 the Suvarnelle pieces that finish it.
 
 Built for **HackTheFashion Global '26** with the [Clothsy](https://app.clothsyai.fabricvton.com)
@@ -24,7 +24,7 @@ finishing the look.
 
 1. **A look** is a garment photograph plus a title. Both feed the cache key.
 2. **The cache is three layers.**
-   - The four demo looks are precomputed and committed under `public/tryon/`. Judges and visitors click
+   - The three demo looks are precomputed and committed under `public/tryon/`. Judges and visitors click
      them for free, and they never touch the API.
    - A runtime cache in Vercel Blob, keyed by `sha256(person photo bytes + garment bytes + title)`, so
      the same photograph with the same look never spends a second credit.
@@ -33,7 +33,7 @@ finishing the look.
 3. **The fidelity gate** (`lib/gate.ts`) runs on every result before it is cached or shown: the head
    region must be unchanged (same face and hair), the side margins must be unchanged (same background
    and pose), the garment region must actually have changed, and its colour must match the garment
-   photograph. A result that fails is never served. The four demo images additionally get a human
+   photograph. A result that fails is never served. The three demo images additionally get a human
    visual check before they are committed.
 4. **The key never leaves the server.** `CLOTHSY_API_KEY` is a Vercel environment variable read only by
    the route handler. It is not in this repository, not in the built output, and never in client

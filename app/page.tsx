@@ -9,7 +9,7 @@ export default function Home() {
           <span>IX</span>The Trousseau Room
         </p>
         <h1>
-          Four looks, <em>made to order</em>, seen on you first.
+          Three looks, <em>made to order</em>, seen on you first.
         </h1>
         <div className="heroRow">
           <p className="lede">
@@ -20,7 +20,7 @@ export default function Home() {
           <div className="heroSpec">
             <p>
               <strong>The capsule</strong>
-              Four looks
+              Three looks
             </p>
             <p>
               <strong>Made</strong>
@@ -38,7 +38,7 @@ export default function Home() {
 
       <section className="section">
         <p className="eyebrow">
-          <span>X</span>The four looks
+          <span>X</span>The three looks
         </p>
         <div className="looks">
           {LOOKS.map((look) => (
@@ -68,7 +68,7 @@ export default function Home() {
           <div className="step">
             <p className="n">01</p>
             <h4>Choose a look</h4>
-            <p>Four looks, each finished with the Suvarnelle pieces the house would put with it.</p>
+            <p>Three looks, each finished with the Suvarnelle pieces the house would put with it.</p>
           </div>
           <div className="step">
             <p className="n">02</p>
@@ -107,7 +107,7 @@ export default function Home() {
               never shown.
             </p>
             <p>
-              The house&rsquo;s try-on allowance is small and cannot be topped up, so the four looks you see are
+              The house&rsquo;s try-on allowance is small and cannot be topped up, so the three looks you see are
               precomputed and free. A live try-on on your own photograph is made once and then cached: the same
               photograph and the same look will never spend a second credit, however many times you click. The counter
               in the corner is read live from Clothsy.

@@ -98,7 +98,7 @@ export default async function LookPage({ params }: { params: Promise<{ slug: str
           </p>
           <p>
             <strong>The capsule</strong>
-            <Link href="/">All four looks</Link>
+            <Link href="/">All three looks</Link>
           </p>
           <p>
             <strong>The house</strong>

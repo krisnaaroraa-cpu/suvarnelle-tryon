@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Suvarnelle · The Trousseau Room",
   description:
-    "Four made-to-order looks from Suvarnelle, Jaipur. Try any of them on your own photograph before you commission one.",
+    "Three made-to-order looks from Suvarnelle, Jaipur. Try any of them on your own photograph before you commission one.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div>
             <p className="lbl">The Trousseau Room</p>
             <p className="addr">
-              Four looks, made to order.
+              Three looks, made to order.
               <br />
               Try-on is a guide, not a fitting.
             </p>

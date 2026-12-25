@@ -1,0 +1,7 @@
+{
+  "look": "vaidehi-anarkali",
+  "verified": true,
+  "verifiedBy": "visual check against the input photograph and the product shot, 25 Dec 2026",
+  "gate": { "head": 1.9, "leftMargin": 3.5, "rightMargin": 5.1, "torso": 53.0, "legs": 73.0, "colourDistance": 19.3 },
+  "note": "Item present and matching in category and colour, same face and hair, pose and background unchanged, nothing added."
+}

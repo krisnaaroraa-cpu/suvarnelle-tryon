@@ -71,26 +71,7 @@ export const LOOKS: Look[] = [
       { k: "Lead time", v: "Nine to eleven weeks" },
     ],
     pieces: ["nocturne-pendant", "ashira-hoop", "aureole-band"],
-    demoVerified: false,
-  },
-  {
-    slug: "meera-saree",
-    numeral: "II",
-    name: "The Meera Saree",
-    sub: "Ivory tissue, woven gold border",
-    price: "From ₹1,85,000",
-    garment: "/looks/saree.jpg",
-    title: "Ivory and gold tissue silk saree with a woven gold border and gold pallu",
-    body:
-      "A pre-draped saree in ivory tissue, its border woven in a fine gold zari that catches light without shining. Pleated once, at the waist, so it falls the same way every time it is worn.",
-    specs: [
-      { k: "Fabric", v: "Ivory tissue silk" },
-      { k: "Work", v: "Woven gold zari border" },
-      { k: "Pieces", v: "Saree, unstitched blouse" },
-      { k: "Lead time", v: "Six to eight weeks" },
-    ],
-    pieces: ["ashira-drop", "aureole-band"],
-    demoVerified: false,
+    demoVerified: true,
   },
   {
     slug: "anandi-kurta",
@@ -101,7 +82,7 @@ export const LOOKS: Look[] = [
     garment: "/looks/kurta.jpg",
     title: "Champagne gold silk women's kurta set with gota embroidery, churidar and dupatta",
     body:
-      "A knee-length kurta in champagne silk, the yoke worked in tonal gota so the embroidery reads only when it moves, over a narrow churidar and a fine dupatta. The quietest of the four, and the one that travels.",
+      "A knee-length kurta in champagne silk, the yoke worked in tonal gota so the embroidery reads only when it moves, over a narrow churidar and a fine dupatta. The quietest of the three, and the one that travels.",
     specs: [
       { k: "Fabric", v: "Champagne silk" },
       { k: "Work", v: "Gota patti, tonal" },
@@ -128,7 +109,7 @@ export const LOOKS: Look[] = [
       { k: "Lead time", v: "Seven to nine weeks" },
     ],
     pieces: ["nocturne-pendant", "ashira-drop", "aureole-band"],
-    demoVerified: false,
+    demoVerified: true,
   },
 ];
 
