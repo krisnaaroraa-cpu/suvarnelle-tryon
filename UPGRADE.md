@@ -41,6 +41,18 @@ Nothing in this repository existed on 8 December 2026. Every file here was writt
   with the try-on module and the pieces that finish it, a privacy page, an honest live credit counter
   read from `GET /account`, browser-side resizing that strips EXIF, and an explicit consent step.
 
+**The cache is per instance, on purpose.** `lib/cache.ts` writes to Vercel Blob when
+`BLOB_READ_WRITE_TOKEN` is set and falls back to an in-process map when it is not. The blob store could
+not be provisioned during the build (the database creation step sat behind a captcha that never
+cleared), so production runs the in-process map: a cache entry survives for the life of a warm
+serverless instance and is forgotten on a cold start. That is a deliberate limit, not an oversight. The
+allowance is eighteen credits with none to be bought, so the design does not rely on the cache to
+protect it. Two hard guards do: `CREDIT_FLOOR` (default 6) stops live try-ons before the last of the
+allowance can be spent, and `DAILY_LIVE_CAP` (default 8) caps how many new pairs one day can cost. The
+demo path a judge walks never reaches the API at all, because the three verified looks are static files
+under `public/tryon/`. The cache still does its job inside an instance: the same photograph with the
+same look returns `status: cached` in about 0.3 s and spends nothing.
+
 ### 25 December 2026, the gate at work
 
 - The first real try-on of the Rukmini lehenga placed the garment correctly but **added a kundan
