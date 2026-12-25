@@ -109,7 +109,7 @@ export const LOOKS: Look[] = [
       { k: "Lead time", v: "Four to six weeks" },
     ],
     pieces: ["ashira-hoop", "nocturne-pendant"],
-    demoVerified: false,
+    demoVerified: true,
   },
   {
     slug: "vaidehi-anarkali",
