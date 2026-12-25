@@ -7,8 +7,9 @@ the Suvarnelle pieces that finish it.
 Built for **HackTheFashion Global '26** with the [Clothsy](https://app.clothsyai.fabricvton.com)
 virtual try-on API. Next.js App Router, deployed on Vercel.
 
-- Live: _(filled in on deploy)_
+- Live: https://suvarnelle-tryon.vercel.app
 - Demo video: _(filled in on upload)_
+- Repository: https://github.com/krisnaaroraa-cpu/suvarnelle-tryon
 - The house itself: https://krisnaaroraa-cpu.github.io/suvarnelle/
 
 ## Why the house sells clothes now
