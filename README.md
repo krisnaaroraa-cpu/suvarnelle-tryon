@@ -8,7 +8,7 @@ Built for **HackTheFashion Global '26** with the [Clothsy](https://app.clothsyai
 virtual try-on API. Next.js App Router, deployed on Vercel.
 
 - Live: https://suvarnelle-tryon.vercel.app
-- Demo video:  (80 seconds, 1080p). YouTube link to follow.
+- Demo video: video/trousseau-room-demo.mp4 (80 seconds, 1080p). YouTube link to follow.
 - Repository: https://github.com/krisnaaroraa-cpu/suvarnelle-tryon
 - The house itself: https://krisnaaroraa-cpu.github.io/suvarnelle/
 
