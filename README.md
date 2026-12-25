@@ -90,3 +90,8 @@ public/tryon/ precomputed, human-checked demo try-ons
 - Every try-on is labelled as AI-generated. No minors, one adult per photograph.
 
 MIT licensed.
+
+## Screenshots
+
+`screenshots/` holds the five images used in the Devpost entry: the landing page, the three looks, a
+look on the house model, the pieces that finish it, and the try-on step on your own photograph.
